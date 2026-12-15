@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planning Viewer"
+  short_description: "Build interactive 3D before and after planning views"
+  default_prompt: "Use $planning-viewer to turn this planning application into an interactive before and after model. Ask me one question at a time as we decide what to show."
